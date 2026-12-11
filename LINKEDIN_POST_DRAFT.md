@@ -1,7 +1,6 @@
 # LinkedIn Post Draft – Task 4
 
 > **Status:** Draft only — do not publish without explicit user review and permission.
-> *(Replace `<GITHUB_REPO_URL>` with the live repository URL once published and verified.)*
 
 ---
 
@@ -19,6 +18,6 @@ What I worked on in Task 4:
 Key takeaway: AI is a huge accelerator for reading unfamiliar codebases, but testing edge cases and reading the source line by line is essential before trusting any explanation.
 
 Explore the full documentation and diagram on GitHub:
-<GITHUB_REPO_URL>
+https://github.com/dharinendra2005/Task4-Explain-Unfamiliar-Code
 
 #AIAssistedDevelopment #Python #OpenSource #CodeAnalysis #SoftwareEngineering #LearningInPublic #Internship
